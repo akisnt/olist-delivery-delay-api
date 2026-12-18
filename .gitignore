@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Data (Olist is CC BY-NC-SA 4.0, download locally, do not upload)
+data/*
+!data/.gitkeep
+!data/README.md
+
+# Trained models
+models/*
+!models/.gitkeep
+
+# Secrets and OS files
+.env
+.DS_Store
